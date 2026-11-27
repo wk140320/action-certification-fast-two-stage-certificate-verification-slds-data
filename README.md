@@ -1,7 +1,7 @@
-# Public Data Companion for the R267 SLDS Action-Certification Manuscript
+# SLDS Action Certification Data
 
-This data repository mirrors the Danish residential indoor-environment dataset and UCI Occupancy Detection archive under their upstream CC BY 4.0 terms, with attribution and source links in `DATA_SOURCES.md`.
+This repository provides the versioned public-data companion for the study on action certification and fast certificate verification in learned switching linear dynamical systems (SLDS). It packages the Danish residential indoor-environment dataset and the UCI Occupancy Detection archive, with upstream attribution and source links in `DATA_SOURCES.md`.
 
-Austria and NOAA ERSSTv5 are not mirrored here; their authoritative records and the manuscript's data partitions are listed in `DATA_SOURCES.md`. Each original source remains authoritative for updated files and license terms.
+Austria and NOAA ERSSTv5 are not mirrored here; their authoritative records and the manuscript data partitions are listed in `DATA_SOURCES.md`. Each source remains authoritative for its files and license terms.
 
-The included full public source files allow readers to inspect the records. The manuscript's development and evaluation partitions are specified in `DATA_SOURCES.md`. The upstream data already exist publicly; this repository does not assert those records are proprietary or exclusive to this study.
+The included source files let readers inspect the public records. The development and evaluation partitions used in the manuscript are documented in `DATA_SOURCES.md`. These upstream records are public and are not claimed as proprietary or exclusive to this study.
